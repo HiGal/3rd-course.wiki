@@ -1,1 +1,1 @@
-1. [Intro to Machine Learning]()
+1. [Intro to Machine Learning](https://github.com/HiGal/3rd-course/wiki/Intro-To-Machine-Learning)
